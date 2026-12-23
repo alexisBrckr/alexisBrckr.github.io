@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VYBE, l'app des jeux de soirée</title>
+<meta name="description" content="Dis combien vous êtes et l'ambiance que tu veux : VYBE te propose un jeu et vous y jouez tout de suite. Bientôt sur iPhone et iPad.">
+<meta property="og:title" content="VYBE, l'app des jeux de soirée">
+<meta property="og:description" content="Dis combien vous êtes et l'ambiance que tu veux : VYBE te propose un jeu.">
+<meta property="og:image" content="https://alexisbrckr.github.io/vybe/img/partage.jpg">
+<meta name="theme-color" content="#7b5cf0">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icone.png">
+<style>
+:root { --nuit: #14142c; --nuit2: #20203f; --violet: #7b5cf0; --jaune: #f5a623; --creme: #f7f5fb; --gris: #b7b3cc; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--nuit); color: var(--creme); font: 1.125rem/1.55 ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.visuel { background: var(--violet); }
+.visuel img { display: block; width: 100%; height: auto; max-height: 62vh; object-fit: cover; }
+main, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+.intro { padding: 3rem 0 3.5rem; max-width: 40rem; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; margin: 0; font-weight: 800; }
+h1 { font-size: clamp(2.6rem, 9vw, 4.75rem); letter-spacing: -.02em; }
+.intro p { font-size: 1.3rem; margin: 1.25rem 0 0; }
+.intro .date { color: var(--jaune); font-weight: 700; }
+h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); }
+.jeux { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20.5rem), 1fr)); }
+.billet { --fond: var(--creme); --encre: var(--nuit); color: var(--encre); display: grid; grid-template-columns: auto 1fr 6.25rem; align-items: center; gap: .9rem; padding: 1rem 0 1rem 1rem; border-radius: 1.4rem; min-height: 7rem;
+  background: var(--fond); -webkit-mask: radial-gradient(circle .7rem at calc(100% - 6.25rem) 0, #0000 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle .7rem at calc(100% - 6.25rem) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle .7rem at calc(100% - 6.25rem) 0, #0000 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle .7rem at calc(100% - 6.25rem) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat; }
+.b1 { --fond: var(--jaune); }
+.b2 { --fond: var(--violet); --encre: #fff; }
+.billet img { border-radius: 1rem; display: block; }
+.billet h3 { font-size: 1.2rem; }
+.billet p { margin: .3rem 0 0; font-size: 1rem; }
+.souche { align-self: stretch; display: grid; place-content: center; text-align: center; font-size: .95rem; line-height: 1.3; border-left: 3px dashed var(--encre); margin: .1rem 0; }
+.souche b { font-size: 1.35rem; font-weight: 800; }
+.suite { color: var(--gris); margin: 1.25rem 0 0; }
+.points { display: grid; gap: 2.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); margin: 5rem 0; }
+.points h2 { font-size: 1.5rem; color: var(--jaune); }
+.points p { margin: .75rem 0 0; }
+.adultes { background: var(--nuit2); border-radius: 1.4rem; padding: 1.5rem; margin: 0 0 4rem; }
+.adultes p { margin: 0; max-width: 60ch; }
+footer { border-top: 1px solid #3b3b6b; padding-top: 1.5rem; padding-bottom: 3rem; color: var(--gris); font-size: 1rem; }
+footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; }
+a { color: var(--jaune); padding: .35rem 0; }
+a:focus-visible { outline: 3px solid var(--creme); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header class="visuel"><picture><source media="(max-width: 640px)" srcset="img/billets-mobile.jpg" width="1000" height="1058"><img src="img/billets.jpg" alt="Le logo de VYBE, un billet jaune marqué d'un V, entouré de billets avec des dés, des cartes et un chrono" width="2000" height="857"></picture></header>
+<main>
+<div class="intro">
+<h1>On joue à quoi ce soir ?</h1>
+<p>Dis à VYBE combien vous êtes, le temps que vous avez et l'ambiance. L'app te montre les jeux qui collent, vous en choisissez un et vous jouez.</p>
+<p class="date">Bientôt sur iPhone et iPad.</p>
+</div>
+<section>
+<h2>Quelques jeux de l'app</h2>
+<ul class="jeux">
+<li class="billet b0"><img src="img/tu-preferes.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Tu préfères ?</h3><p>10 à 30 min</p></div><div class="souche"><b>2–20</b>joueurs</div></li>
+<li class="billet b1"><img src="img/qui-pourrait.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Qui pourrait... ?</h3><p>10 à 30 min</p></div><div class="souche"><b>3–20</b>joueurs</div></li>
+<li class="billet b2"><img src="img/mimes-express.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Mimes express</h3><p>10 à 20 min</p></div><div class="souche"><b>4–20</b>joueurs</div></li>
+<li class="billet b0"><img src="img/meme-frequence.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Même fréquence</h3><p>5 à 25 min</p></div><div class="souche"><b>3–12</b>joueurs</div></li>
+<li class="billet b1"><img src="img/deux-verites.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Deux vérités, un mensonge</h3><p>10 à 40 min</p></div><div class="souche"><b>3–12</b>joueurs</div></li>
+<li class="billet b2"><img src="img/debat-absurde.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Débat absurde</h3><p>10 à 45 min</p></div><div class="souche"><b>3–16</b>joueurs</div></li>
+<li class="billet b0"><img src="img/petit-bac.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Petit Bac</h3><p>10 à 20 min</p></div><div class="souche"><b>2–12</b>joueurs</div></li>
+<li class="billet b1"><img src="img/a-contre-courant.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>À contre-courant</h3><p>3 à 12 min</p></div><div class="souche"><b>3–16</b>joueurs</div></li>
+<li class="billet b2"><img src="img/du-tac-au-tac.png" alt="" width="76" height="76" loading="lazy"><div class="corps"><h3>Du tac au tac</h3><p>4 à 15 min</p></div><div class="souche"><b>3–12</b>joueurs</div></li>
+</ul>
+<p class="suite">Et plus d'une centaine d'autres : questions, défis, bluff, dés, cartes et jeux de société.</p>
+</section>
+<div class="points">
+<section><h2>Des règles courtes</h2><p>Quelques étapes à lire à voix haute, et tout le monde a compris. VYBE gère les tours, le chrono et les scores.</p></section>
+<section><h2>Un téléphone, ou chacun le sien</h2><p>Passez-vous le téléphone, ou rejoignez la partie avec un code ou un QR code, dans la même pièce.</p></section>
+<section><h2>Gratuit, sans pub</h2><p>Pas de compte obligatoire. Ce que tu écris reste sur ton téléphone, sauf ce que tu partages avec les joueurs d'une partie.</p></section>
+</div>
+<section class="adultes"><p>Tous les jeux se jouent sans alcool. Les gorgées sont une option réservée aux personnes majeures. L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p></section>
+</main>
+<footer><nav><a href="aide.html">Aide</a><a href="confidentialite.html">Confidentialité</a><a href="mailto:alexisbrucker07@gmail.com">Nous écrire</a></nav></footer>
+</body>
+</html>
